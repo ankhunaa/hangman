@@ -1,0 +1,96 @@
+body {
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: sans-serif;
+}
+
+.box_1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.life {
+  display: flex;
+  height: 40px;
+  width: 250px;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.life1,
+.life2,
+.life3,
+.life4,
+.life5,
+.life6,
+.life7 {
+  background-image: url("./image.png");
+  background-size: cover;
+  width: 40px;
+  height: 40px;
+}
+
+.man {
+  width: 500px;
+  height: 700px;
+  background-color: #000;
+  background-image: url("./0.jpg");
+  background-size: cover;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+
+.wordDisplay {
+  width: auto;
+  height: 40px;
+  font-size: 30px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.button11 {
+  width: 900px;
+  background-color: dimgray;
+  padding: 30px;
+  border-radius: 50px;
+}
+
+.word {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.line_1,
+.line_2,
+.line_3 {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* One style for all letter buttons */
+[class^="button_"] {
+  width: 70px;
+  height: 70px;
+  background-color: #fff;
+  font-size: 32px;
+  font-weight: bold;
+  color: #000;
+  border: 2px solid #000;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+[class^="button_"]:hover {
+  background-color: #ddd;
+}
